@@ -1,0 +1,1 @@
+[Video Explicativo: ScriptableEvents with Arguments and Callbacks](https://www.youtube.com/watch?v=7fzRZw_jBiU&t=63s)
